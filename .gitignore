@@ -1,0 +1,6 @@
+.vscode/
+__pycache__/
+*.pyc
+sikat_gigi_tahap1_mekanisme.py
+sikat_gigi_tahap1_mekanisme.manifest
+sikat_gigi_tahap1_mekanisme/

@@ -1,0 +1,10 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "Mechanical Design Assistant",
+  "description": {
+    "": "Model 3D Lengkap Sikat Gigi Elektrik Realistis (Mekanisme Gear Involute 3 Tingkat + Elektronik + Casing 2 Bagian + Kepala Sikat Bulat)."
+  },
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}
